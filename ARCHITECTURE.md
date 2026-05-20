@@ -443,6 +443,20 @@ EVM storage slots are 32 bytes each. Field ordering in structs is packed to mini
 
 ---
 
+## Frontend reputation UI
+
+Two distinct on-chain reputation systems surface in the Next.js app:
+
+| UI route      | Contract             | What it shows                                                                     |
+| ------------- | -------------------- | --------------------------------------------------------------------------------- |
+| `/reputation` | `ReputationRegistry` | Cumulative escrow rating average (`averageRating`) for any address                |
+| `/dashboard`  | `TrustLedger`        | `submitRating` form on `APPROVED` / `RESOLVED` contracts                          |
+| `/juror`      | `JurorRegistry`      | Juror stake reputation (100 → −10 per minority vote); unrelated to escrow ratings |
+
+Local dev: deploy with `npm run hardhat:deploy:local` so `artifacts/deployed-addresses.json` includes `ReputationRegistry`; `next.config.ts` injects `NEXT_PUBLIC_REPUTATION_REGISTRY_ADDRESS` at build time.
+
+---
+
 ## Threat Mitigations
 
 The following mechanisms address the protocol's stated threat model directly.
@@ -466,6 +480,15 @@ After each dispute finalizes, `unlockFromDispute` sets a 7-day cooldown (`JUROR_
 ### Sybil attacks (fake juror identities)
 
 `isEligible()` now enforces a minimum reputation of 20 (`MIN_REPUTATION`). A freshly registered Sybil account starts at reputation 100 but drops by 10 per minority vote. After 8 slashed votes the account falls below the threshold and is permanently excluded until the operator tops up reputation - which requires genuinely honest participation.
+
+---
+
+## Related docs
+
+- [Home](Home.md) - documentation index
+- [Contract Reference](CONTRACTS.md) - full public API for all contracts
+- [GitHub Models](GITHUB_MODELS.md) - `.prompt.yml` examples, Python SDK, and Actions workflow
+- [Contributing](CONTRIBUTING.md) - local setup and demo scripts
 
 ---
 
