@@ -23,6 +23,7 @@ Use the rendered pages below instead of raw wiki Markdown copies.
 - [CodeRabbit](https://kevinle3212.github.io/TrustLedger/CODERABBIT/)
 - [Contributing](https://kevinle3212.github.io/TrustLedger/CONTRIBUTING/)
 - [Frontend](https://kevinle3212.github.io/TrustLedger/FRONTEND/)
+- [Analytics And Native Kernels](https://kevinle3212.github.io/TrustLedger/ANALYTICS/)
 - [Oracle](https://kevinle3212.github.io/TrustLedger/ORACLE/)
 - [Solana](https://kevinle3212.github.io/TrustLedger/SOLANA/)
 - [Utilities](https://kevinle3212.github.io/TrustLedger/UTILITIES/)
