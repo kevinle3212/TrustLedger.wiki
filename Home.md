@@ -1,39 +1,40 @@
 # TrustLedger Documentation
 
-**Authors & Contributors:** [Kevin Le](https://www.linkedin.com/in/lekevin1),
-[Kellen Snider](https://www.linkedin.com/in/kellen-snider-683396256/)
+Canonical documentation is maintained in the repository [docs/](https://github.com/kevinle3212/TrustLedger/tree/main/docs) folder
+and published as rendered pages at <https://kevinle3212.github.io/TrustLedger>.
 
-This page is the documentation entry point for developers, reviewers, operators,
-and frontend contributors working on TrustLedger.
+Use the rendered pages below instead of raw wiki Markdown copies.
 
-## Start Here
+## Table Of Contents
 
-| Document                                | Use It For                                                              |
-| --------------------------------------- | ----------------------------------------------------------------------- |
-| [Architecture](ARCHITECTURE.md)         | System components, data flow, and network support.                      |
-| [Smart Contracts](SMART-CONTRACTS.md)   | Contract-by-contract reference for Solidity APIs.                       |
-| [Escrow Lifecycle](ESCROW-LIFECYCLE.md) | Proposal, funding, work, approval, dispute, warranty, and rating flows. |
-| [Arbitration](ARBITRATION.md)           | Juror selection, commit-reveal voting, appeals, rewards, and slashing.  |
-| [Deployment](DEPLOYMENT.md)             | Local and Ethereum Sepolia deployment with current scripts.             |
-| [Testing](TESTING.md)                   | Foundry, Hardhat, frontend, fork, lint, and CI test commands.           |
-| [Environment](ENVIRONMENT.md)           | Required and optional environment variables.                            |
-| [Sepolia Faucets](FAUCETS.md)           | Current Sepolia ETH faucet options, rate limits, and debugging tips.    |
-| [CI/CD](CI-CD.md)                       | GitHub Actions workflow triggers, jobs, secrets, and gotchas.           |
-| [Frontend](FRONTEND.md)                 | Next.js app structure, wallet config, API routes, and services.         |
-| [GitHub Models](GITHUB_MODELS.md)       | AI helper scripts, prompt evaluation, and workflow notes.               |
-| [TypeScript SDK](TYPESCRIPT-SDK.md)     | ABI, TypeChain, helper exports, and TypeScript usage.                   |
-| [Security](SECURITY.md)                 | Access control, escrow risks, arbitration risks, and audit status.      |
-| [Legal And Compliance](LEGAL.md)        | Legal document inventory, review triggers, and jurisdiction caveats.    |
-| [Contributing](CONTRIBUTING.md)         | Setup, style, linting, docs, and PR expectations.                       |
-
-## Compatibility Pages
-
-Some legacy docs are kept because MkDocs, wiki sync, or external links may still
-reference them. When a topic has a canonical page, the legacy page links to the
-canonical version instead of duplicating stale details.
-
-| Legacy Page                        | Canonical Page                        |
-| ---------------------------------- | ------------------------------------- |
-| [Contract Reference](CONTRACTS.md) | [Smart Contracts](SMART-CONTRACTS.md) |
-| [FAQ](FAQ.md)                      | Topic-specific docs above             |
-| [Miscellaneous](MISCELLANEOUS.md)  | Topic-specific docs above             |
+- [Home](https://kevinle3212.github.io/TrustLedger/Home/)
+- [Architecture](https://kevinle3212.github.io/TrustLedger/ARCHITECTURE/)
+- [Smart Contracts](https://kevinle3212.github.io/TrustLedger/SMART-CONTRACTS/)
+- [Escrow Lifecycle](https://kevinle3212.github.io/TrustLedger/ESCROW-LIFECYCLE/)
+- [Arbitration](https://kevinle3212.github.io/TrustLedger/ARBITRATION/)
+- [Deployment](https://kevinle3212.github.io/TrustLedger/DEPLOYMENT/)
+- [Testing](https://kevinle3212.github.io/TrustLedger/TESTING/)
+- [Security](https://kevinle3212.github.io/TrustLedger/SECURITY/)
+- [Legal And Compliance](https://kevinle3212.github.io/TrustLedger/LEGAL/)
+- [Admin Dashboard](https://kevinle3212.github.io/TrustLedger/ADMIN/)
+- [Environment](https://kevinle3212.github.io/TrustLedger/ENVIRONMENT/)
+- [Sepolia Faucets](https://kevinle3212.github.io/TrustLedger/FAUCETS/)
+- [CI/CD](https://kevinle3212.github.io/TrustLedger/CI-CD/)
+- [CodeRabbit](https://kevinle3212.github.io/TrustLedger/CODERABBIT/)
+- [Contributing](https://kevinle3212.github.io/TrustLedger/CONTRIBUTING/)
+- [Frontend](https://kevinle3212.github.io/TrustLedger/FRONTEND/)
+- [Oracle](https://kevinle3212.github.io/TrustLedger/ORACLE/)
+- [Solana](https://kevinle3212.github.io/TrustLedger/SOLANA/)
+- [Utilities](https://kevinle3212.github.io/TrustLedger/UTILITIES/)
+- [Type Stubs](https://kevinle3212.github.io/TrustLedger/STUBS/)
+- [SWC And Artifacts](https://kevinle3212.github.io/TrustLedger/SWC/)
+- [TypeScript SDK](https://kevinle3212.github.io/TrustLedger/TYPESCRIPT-SDK/)
+- [Wallets](https://kevinle3212.github.io/TrustLedger/WALLETS/)
+- [FAQ](https://kevinle3212.github.io/TrustLedger/FAQ/)
+- [Docker](https://kevinle3212.github.io/TrustLedger/DOCKER/)
+- [Kubernetes](https://kevinle3212.github.io/TrustLedger/KUBERNETES/)
+- [GitHub Models](https://kevinle3212.github.io/TrustLedger/GITHUB_MODELS/)
+- [Contract Reference](https://kevinle3212.github.io/TrustLedger/CONTRACTS/)
+- [Miscellaneous](https://kevinle3212.github.io/TrustLedger/MISCELLANEOUS/)
+- [Presentation](https://kevinle3212.github.io/TrustLedger/PRESENTATION/)
+- [Demo](https://kevinle3212.github.io/TrustLedger/DEMO/)
