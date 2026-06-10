@@ -15,6 +15,8 @@ Use the rendered pages below instead of raw wiki Markdown copies.
 - [Deployment](https://kevinle3212.github.io/TrustLedger/DEPLOYMENT/)
 - [Testing](https://kevinle3212.github.io/TrustLedger/TESTING/)
 - [Security](https://kevinle3212.github.io/TrustLedger/SECURITY/)
+- [Audit Readiness](https://kevinle3212.github.io/TrustLedger/AUDIT-READINESS/)
+- [GitHub Rulesets](https://kevinle3212.github.io/TrustLedger/GITHUB-RULESETS/)
 - [Legal And Compliance](https://kevinle3212.github.io/TrustLedger/LEGAL/)
 - [Admin Dashboard](https://kevinle3212.github.io/TrustLedger/ADMIN/)
 - [Environment](https://kevinle3212.github.io/TrustLedger/ENVIRONMENT/)
