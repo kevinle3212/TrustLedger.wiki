@@ -42,4 +42,7 @@ Use the rendered pages below instead of raw wiki Markdown copies.
 - [Contract Reference](https://kevinle3212.github.io/TrustLedger/CONTRACTS/)
 - [Miscellaneous](https://kevinle3212.github.io/TrustLedger/MISCELLANEOUS/)
 - [Presentation](https://kevinle3212.github.io/TrustLedger/PRESENTATION/)
+- [Credits](https://kevinle3212.github.io/TrustLedger/CREDITS/)
+- [Agent and Task Context](https://kevinle3212.github.io/TrustLedger/AGENT-CONTEXT/)
+- [Quality Standards](https://kevinle3212.github.io/TrustLedger/QUALITY-STANDARDS/)
 - [Demo](https://kevinle3212.github.io/TrustLedger/DEMO/)
